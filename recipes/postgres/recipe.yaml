@@ -1,6 +1,6 @@
 name: postgres
 version: "18.7"
-revision: 4
+revision: 5
 description: PostgreSQL with its contrib modules and popular extensions, its libraries bundled
 homepage: https://www.postgresql.org
 license: PostgreSQL
@@ -14,15 +14,15 @@ build-deps:
   brew: [openssl@3, icu4c, lz4, zstd, libxml2, libxslt, pkgconf, cmake, geos, proj, json-c, protobuf-c]
 test: [postgres --version, "^postgres \\(PostgreSQL\\) {version}$"]
 extensions:
-  pgvector: {url: "https://github.com/pgvector/pgvector/archive/refs/tags/{tag}.tar.gz", tag: v0.8.7, sha256: "cac0b10c360f05b2d521200105ba3697e773d4cd3731f5a915a7e37ebe0bea85"}
+  pgvector: {url: "https://github.com/pgvector/pgvector/archive/refs/tags/{tag}.tar.gz", tag: v1.0.0, sha256: "4c51677b5620bce4544f06b34e354805ce05662be58927ae6119ce54c4d15952"}
   pg_cron: {url: "https://github.com/citusdata/pg_cron/archive/refs/tags/{tag}.tar.gz", tag: v1.6.8, sha256: "c19ab9bb35406c60fb51ecda993737c083850abe424acb6c1030439d00a1f8e4"}
   pg_partman: {url: "https://github.com/pgpartman/pg_partman/archive/refs/tags/{tag}.tar.gz", tag: v5.5.1, sha256: "03671eb27a0dc0056a3eacf1435c0e2651dfb4d32d235fb3075e066106f68a9b"}
   pg_hint_plan: {url: "https://github.com/ossc-db/pg_hint_plan/archive/refs/tags/{tag}.tar.gz", tag: REL18_1_8_1, sha256: "a4fca485e54fe8e67f9104595ab254aee17cf766d0f261666f5079965d225f6a"}
-  hypopg: {url: "https://github.com/HypoPG/hypopg/archive/refs/tags/{tag}.tar.gz", tag: 1.4.5, sha256: "9d1981af0c55ac75ab4e2648e0050ee626c1af4c68b24259e3c744ff5211ce49"}
+  hypopg: {url: "https://github.com/HypoPG/hypopg/archive/refs/tags/{tag}.tar.gz", tag: 1.4.6, sha256: "29501c5815c6adfd6f63a08c00ecb61ae04d9355053e72b51b1acae5a9513a3e"}
   pgaudit: {url: "https://github.com/pgaudit/pgaudit/archive/refs/tags/{tag}.tar.gz", tag: "18.1", sha256: "f585ef3c741d7bad322b69c9c917b9ed79c800f15460f585be4cc96ef3f8ce0f"}
   pg_repack: {url: "https://github.com/reorg/pg_repack/archive/refs/tags/{tag}.tar.gz", tag: ver_1.5.3, sha256: "9439892c0b7c7575677f61133e5692f3e8cfd5c6688c5db4fb202320c668c745"}
   wal2json: {url: "https://github.com/eulerto/wal2json/archive/refs/tags/{tag}.tar.gz", tag: wal2json_2_7, sha256: "e6c12d02dc32e4d610dce33ee52ea85a54e12a563e79c4844508b6c061ff07a1"}
-  timescaledb: {url: "https://github.com/timescale/timescaledb/archive/refs/tags/{tag}.tar.gz", tag: 2.32.2, build: bootstrap, sha256: "b103fd7fca14641f4aae1aa26b65497c78c56e1167f769b4d82e73137cc9cb52"}
+  timescaledb: {url: "https://github.com/timescale/timescaledb/archive/refs/tags/{tag}.tar.gz", tag: 2.32.3, build: bootstrap, sha256: "9d76587f2968165ba5971dca5d622bb318dbea98daf765afb18787f82cbea1f5"}
   postgis: {url: "https://download.osgeo.org/postgis/source/postgis-{tag}.tar.gz", tag: 3.7.0, build: configure, sha256: "832bbf50f2b6f57fab053bc9676b3bfe641e5bf966cdcb28c7926f8d4b3c5e04"}
 updates:
   - {field: .version, type: postgres, series: "18"}

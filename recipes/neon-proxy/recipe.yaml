@@ -1,6 +1,6 @@
 name: neon-proxy
 version: "8853"
-revision: 1
+revision: 2
 description: Neon's proxy, with the postgres auth backend for local development
 homepage: https://github.com/neondatabase/neon/tree/main/proxy
 license: Apache-2.0
@@ -15,14 +15,14 @@ build-deps:
   brew: [protobuf, cmake]
 cache: rust
 rustup:
-  version: 1.29.3
+  version: 1.29.4
   downloads:
     linux-x64:
       url: https://static.rust-lang.org/rustup/archive/{.rustup.version}/x86_64-unknown-linux-gnu/rustup-init
-      sha256: "b1c8cb14e30889e7e2999e6b69e62d9e9b9ffc0f4df8180564d306d9680e6c55"
+      sha256: "dd881cd289f588cae10e098b675fe77e2dc66cba7246a2ef2381f33a0f363c13"
     linux-arm64:
       url: https://static.rust-lang.org/rustup/archive/{.rustup.version}/aarch64-unknown-linux-gnu/rustup-init
-      sha256: "9f608c142e0e38a78957d0661ba1dfaf0b6fb37184cfaa4b9a0aa57af6184282"
+      sha256: "62688ed6e38d7331725d3d7d6029811188350be85d74f07f6edf22929a8a9125"
 test: [neon-proxy --help, "possible values:.*postgres"]
 test-postgres: postgres-18.7-1
 updates:
